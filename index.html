@@ -1,0 +1,30 @@
+<html>
+<h1>今日の献立をランダムで決めるけど90%の確率でもやしになるサイト</h1>
+<br>
+<p id="food"></p>
+<br>
+<p id="kyouhanani">( 　´∀｀)今日は何かなー？</p>
+<button onclick="gacha()">献立を決めます</button>
+<script>
+function gacha(){
+document.getElementById("food").textContent = "？？？";
+document.getElementById("kyouhanani").textContent = "((( ；ﾟДﾟ)))選び中..";
+setTimeout(function(){
+const list = ["もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","カレー","もやし","もやし","もやし","もやし","もやし","もやし","今日は抜きよ！","もやし","もやし","もやし","もやし","もやし","もやし","唐揚げ","もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","もやし","味の素の餃子","もやし","もやし"]
+const r = Math.floor(Math.random() * list.length);
+const food = list[r]
+document.getElementById("food").textContent = food;
+if (food === "もやし") {
+  document.getElementById("kyouhanani").textContent = "(   ´ ∀`)ｳｩｩ「今日ももやしか..」";
+} else if (food === "今日は抜きよ！") {
+  document.getElementById("kyouhanani").textContent = "(；ﾟДﾟ)「断食は嫌だあああ！！」";
+} else {
+  document.getElementById("kyouhanani").textContent = "(ﾟ∀ﾟ)「今日はお祭りだぜ！」";
+}
+}, 1000);
+}
+</script>
+<a href="https://x.com" target="_blank">
+Xで結果をシェアする
+</a>
+</html>
